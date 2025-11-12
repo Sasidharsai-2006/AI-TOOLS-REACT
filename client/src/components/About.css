@@ -1,0 +1,438 @@
+/* About Section Styles */
+.about-section {
+  padding: 80px 0;
+  background: #f8fafc;
+  color: #3b82f6;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.about-text {
+  animation: fadeInLeft 1s ease-out;
+}
+
+.about-subtitle {
+  font-size: 1.2rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.about-description p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 25px;
+}
+
+.about-features {
+  margin: 40px 0;
+}
+
+.about-features .feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.about-features .feature:hover {
+  transform: translateY(-5px);
+}
+
+.about-features .feature i {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.about-features .feature h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.about-features .feature p {
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.stats .stat {
+  text-align: center;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.stats .stat:hover {
+  transform: translateY(-5px);
+}
+
+.stats .stat h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+
+.stats .stat p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.stats .stat .stat-description {
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.about-visual {
+  animation: fadeInRight 1s ease-out 0.3s both;
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visual-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+.ai-brain {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3rem;
+  z-index: 10;
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.brain-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(102, 126, 234, 0.2) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: glow 4s ease-in-out infinite;
+}
+
+.neural-network {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+}
+
+.neural-network .node {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.node-1 { top: 0; left: 50%; transform: translateX(-50%); animation-delay: 0s; }
+.node-2 { top: 50%; right: 0; transform: translateY(-50%); animation-delay: 1s; }
+.node-3 { bottom: 0; left: 50%; transform: translateX(-50%); animation-delay: 2s; }
+.node-4 { top: 50%; left: 0; transform: translateY(-50%); animation-delay: 3s; }
+
+.neural-network .connection {
+  position: absolute;
+  height: 3px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 2px;
+  animation: flow 5s ease-in-out infinite;
+}
+
+.conn-1 { top: 12px; left: 50%; width: 150px; transform: translateX(-50%) rotate(45deg); transform-origin: left center; }
+.conn-2 { top: 50%; right: 12px; width: 150px; transform: translateY(-50%) rotate(45deg); transform-origin: right center; }
+.conn-3 { bottom: 12px; left: 50%; width: 150px; transform: translateX(-50%) rotate(-45deg); transform-origin: left center; }
+.conn-4 { top: 50%; left: 12px; width: 150px; transform: translateY(-50%) rotate(-45deg); transform-origin: left center; }
+
+.floating-icons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.floating-icons i {
+  position: absolute;
+  font-size: 2rem;
+  color: #667eea;
+  opacity: 0.6;
+  animation: float 8s ease-in-out infinite;
+}
+
+.floating-icons i:nth-child(1) { top: 20px; left: 20px; animation-delay: 0s; }
+.floating-icons i:nth-child(2) { top: 20px; right: 20px; animation-delay: 2s; }
+.floating-icons i:nth-child(3) { bottom: 20px; left: 20px; animation-delay: 4s; }
+.floating-icons i:nth-child(4) { bottom: 20px; right: 20px; animation-delay: 6s; }
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.mission, .vision {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.mission:hover, .vision:hover {
+  transform: translateY(-5px);
+}
+
+.mission h3, .vision h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.mission p, .vision p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #6b7280;
+}
+
+/* Animations */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes flow {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 0;
+  }
+  
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    margin-bottom: 60px;
+  }
+  
+  .about-text {
+    text-align: center;
+  }
+  
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .mission-vision {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .about-visual {
+    height: 400px;
+  }
+  
+  .visual-container {
+    width: 300px;
+    height: 300px;
+  }
+  
+  .ai-brain {
+    width: 100px;
+    height: 100px;
+    font-size: 2.5rem;
+  }
+  
+  .neural-network {
+    width: 250px;
+    height: 250px;
+  }
+  
+  .neural-network .node {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .neural-network .connection {
+    height: 2px;
+  }
+  
+  .conn-1, .conn-2, .conn-3, .conn-4 {
+    width: 125px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-content {
+    gap: 40px;
+  }
+  
+  .about-features .feature {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .about-features .feature i {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+  
+  .stats .stat {
+    padding: 20px;
+  }
+  
+  .stats .stat h3 {
+    font-size: 2rem;
+  }
+  
+  .mission, .vision {
+    padding: 30px 25px;
+  }
+  
+  .mission h3, .vision h3 {
+    font-size: 1.5rem;
+  }
+  
+  .about-visual {
+    height: 300px;
+  }
+  
+  .visual-container {
+    width: 250px;
+    height: 250px;
+  }
+  
+  .ai-brain {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+  }
+  
+  .neural-network {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .neural-network .node {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .conn-1, .conn-2, .conn-3, .conn-4 {
+    width: 100px;
+  }
+}
